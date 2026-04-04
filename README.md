@@ -1,1 +1,1 @@
-# Django-Hotel-Management-Project-
+Built a Django-based Hotel Management System for handling room bookings, guest management, and payment processing. The application supports booking operations, room allocation, and billing with a structured database, enabling efficient hotel operations and seamless customer management.
